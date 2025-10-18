@@ -14,3 +14,4 @@
 - `@` - Navigate folders of directory
 - `!` - Change CLI interface to normal from gemini
 - `cntrl + y` - Navigate yolo mood
+- `GEMINI.md` - File to put instrucitons for agent in
